@@ -11,8 +11,8 @@
       aarch64-linux = "https://app.warp.dev/download?channel=preview&package=deb_arm64";
     };
     debShas = {
-      x86_64-linux = "sha256-MTa8Lamy85TQMU5JEb5hbP/PtQiLxXAwCB1BJaD4+fM=";
-      aarch64-linux = "sha256-y+VJNBmaKjR6OxmIbeIwzmDYPTaaygQAo2RaW8wcY+c=";
+      x86_64-linux = "sha256-E1Ywk9etbjxURNExnnF3NE4ttoOQiZCoTlteZ6hMDfE=";
+      aarch64-linux = "sha256-ebqfOSBOf+179CPAoT+liwwuk6GfaMcUv6JFZfv4GYY=";
     };
     forAll = f: nixpkgs.lib.genAttrs systems (system: f (import nixpkgs {
       inherit system;
@@ -24,7 +24,7 @@
       in {
         default = pkgs.stdenv.mkDerivation {
           pname   = "warp-terminal-preview";
-          version = "0.2026.12.02.08.21.preview.02";
+          version = "0.2026.12.09.08.19.preview.01";
 
           src = pkgs.fetchurl {
             url = debUrls.${system};
